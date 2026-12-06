@@ -38,6 +38,7 @@ A free, open-source tiling window manager for Windows. Automatic layouts, smooth
 | **[ChatCLI](https://github.com/Page011/chatCLI)** | Whatsapp and Microsoft Teams in a TUI so they stop hogging your RAM |
 | **[WTGF](https://github.com/Page011/Windows-Terminal-Gap-Fix)** | A minimal rust script that fixes the gap between taskbar and terminal on Windows |
 | **[Tugboat](https://github.com/Page011/LocalTugboat)** | A file sharing app similar to local send, but with saved devices and a temp storage contianer |
+| **[Morse Mouse](https://github.com/Page011/Morse-Mouse)** | A way to type whole sentences with your mouse via morse code (0% ai) |
 
 ---
 
