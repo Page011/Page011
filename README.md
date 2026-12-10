@@ -42,6 +42,15 @@ A free, open-source tiling window manager for Windows. Automatic layouts, smooth
 
 ---
 
+
+<p align="center">
+  <a href="https://github-stats-extended.vercel.app/api?username=Page011&hide_title=true&show_icons=true&theme=dark">
+    <img src="https://github-stats-extended.vercel.app/api?username=Page011&hide_title=true&show_icons=true&theme=dark" alt="GitHub Stats">
+  </a>
+</p>
+
+---
+
 <div align="center">
 
 **Enjoy using my tools?**
@@ -49,4 +58,5 @@ A free, open-source tiling window manager for Windows. Automatic layouts, smooth
 [Star Astur](https://github.com/Page011/Astur) · [Report a bug](https://github.com/Page011/Astur/issues) · [Support my work](https://github.com/sponsors/Page011)
 
 </div>
+
 
