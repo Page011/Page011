@@ -40,6 +40,8 @@ A free, open-source tiling window manager for Windows. Automatic layouts, smooth
 | **[Tugboat](https://github.com/Page011/LocalTugboat)** | A file sharing app similar to local send, but with saved devices and a temp storage contianer |
 | **[Morse Mouse](https://github.com/Page011/Morse-Mouse)** | A way to type whole sentences with your mouse via morse code (0% ai) |
 
+<p>Please note these are all worked on in my spare time. Astur is my main project. If you want to contact me open an issue on Astur or message me on [Daily Dev](https://daily.dev/page011) </p>
+
 ---
 
 
